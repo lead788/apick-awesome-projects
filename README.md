@@ -82,8 +82,8 @@ API 키는 [apick.app](https://apick.app) 가입 후 마이페이지에서 발�
 | 52 | [apick-corp-page-snapshot](https://github.com/lead788/apick-corp-page-snapshot) | Node.js | 링크드인 회사 정보 스냅샷 | 회사 페이지 URL 로 회사명·직원 수·업종·소개를 모아 영업·투자 리서치 표로 만듭니다. |
 | 53 | [apick-corp-profit-board](https://github.com/lead788/apick-corp-profit-board) | Node.js | 기업 손익 현황판 | 법인의 매출·영업이익·순이익을 사업연도별로 표로 만듭니다. |
 | 54 | [apick-crypto-premium-board](https://github.com/lead788/apick-crypto-premium-board) | Python | 가상자산 국내외 가격·프리미엄 보드 | 심볼 목록의 국내 거래소 가격·24시간 변동·해외 가격·프리미엄(%)을 보드로 만듭니다. |
-| 55 | [apick-dart-annual-report-finder](https://github.com/lead788/apick-dart-annual-report-finder) | Python | 사업보고서 공시 찾기 | 기업의 정기공시(사업·반기·분기 보고서)만 골라 접수번호와 접수일을 정리합니다. |
-| 56 | [apick-dart-balance-sheet-export](https://github.com/lead788/apick-dart-balance-sheet-export) | Python | 재무제표 계정 내보내기 | 기업의 재무제표 계정별 당기·전기 금액을 표로 내보냅니다. |
+| 55 | [apick-dart-annual-report-finder](https://github.com/lead788/apick-dart-annual-report-finder) | Python | 사업보고서 공시 찾기 | 기업의 정기공시(사업·반기·분기 보고서)만 골라 보고서명과 접수일을 정리합니다. |
+| 56 | [apick-dart-balance-sheet-export](https://github.com/lead788/apick-dart-balance-sheet-export) | Python | 주요 재무 계정 내보내기 | 기업의 금액 상위 재무 계정(자산총계·매출 등)과 금액을 표로 내보냅니다. |
 | 57 | [apick-dart-corp-info-bulk](https://github.com/lead788/apick-dart-corp-info-bulk) | Node.js | 상장사 기본정보 일괄 조회 | 기업코드 목록의 대표자·업종코드·홈페이지를 모아 기본정보 시트를 만듭니다. |
 | 58 | [apick-debarred-company-screen](https://github.com/lead788/apick-debarred-company-screen) | Node.js | 입찰 제재 업체 스크리닝 | 사업자번호 목록이 입찰 참가 제한 등 제재 이력에 있는지 일괄 확인합니다. |
 | 59 | [apick-disclosure-digest](https://github.com/lead788/apick-disclosure-digest) | Node.js | 전자공시 다이제스트 | 고유번호와 기간을 주면 공시 목록을 표로 만들어 날짜순으로 정리합니다. |
@@ -103,7 +103,7 @@ API 키는 [apick.app](https://apick.app) 가입 후 마이페이지에서 발�
 | 73 | [apick-exchange-rate-report](https://github.com/lead788/apick-exchange-rate-report) | Node.js | 월평균 환율 리포트 | 월·통화를 지정해 원화 기준 월평균·연평균 환율 표를 만듭니다. 정산·결산 환산에 씁니다. |
 | 74 | [apick-factory-finder](https://github.com/lead788/apick-factory-finder) | Python | 제조·공장 사업자 찾기 | 제조업·공장 사업자를 지역·키워드로 찾아 목록으로 저장합니다. |
 | 75 | [apick-finance-firm-finder](https://github.com/lead788/apick-finance-firm-finder) | Python | 금융·보험 사업자 찾기 | 금융·보험·대부 관련 사업자를 지역별로 찾아 목록으로 저장합니다. |
-| 76 | [apick-financials-table](https://github.com/lead788/apick-financials-table) | Node.js | 재무제표 계정 표 | 고유번호와 사업연도로 재무제표 계정과목을 내려받아 계정·당기·전기 금액 표로 만듭니다. |
+| 76 | [apick-financials-table](https://github.com/lead788/apick-financials-table) | Node.js | 주요 재무 계정 표 | 고유번호와 사업연도로 금액이 큰 주요 재무 계정(자산총계·매출 등)을 계정·금액 표로 만듭니다. |
 | 77 | [apick-fx-basket-report](https://github.com/lead788/apick-fx-basket-report) | Node.js | 통화 바스켓 환율 리포트 | 여러 통화의 단위·월평균·연평균 환율을 한 표로 비교합니다. |
 | 78 | [apick-geojson-area-calculator](https://github.com/lead788/apick-geojson-area-calculator) | Python | GeoJSON 면적·둘레 계산 | GeoJSON 파일의 도형 종류·면적(㎡·평)·둘레·꼭짓점 수를 계산해 표로 보여 줍니다. |
 | 79 | [apick-google-keyword-rank](https://github.com/lead788/apick-google-keyword-rank) | Node.js | 구글 키워드 순위 점검 | 키워드별 내 도메인의 구글 노출 순위를 확인해 순위가 낮은 키워드를 표시합니다. |
