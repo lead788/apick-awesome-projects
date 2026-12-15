@@ -91,7 +91,7 @@ API 키는 [apick.app](https://apick.app) 가입 후 마이페이지에서 발�
 | 61 | [apick-phone-list-validator](https://github.com/lead788/apick-phone-list-validator) | Python | 전화번호 목록 검증기 | 전화번호 목록의 형식·회선 유형(모바일·유선)·국가를 점검해 문자 발송 대상 목록을 정리합니다. |
 | 62 | [apick-price-drop-monitor](https://github.com/lead788/apick-price-drop-monitor) | Python | 상품 페이지 가격 변동 감시 | 상품 페이지의 현재 가격을 확인해 지난 가격과 비교하고 내린 상품을 알려 줍니다. |
 | 63 | [apick-public-price-history](https://github.com/lead788/apick-public-price-history) | Node.js | 공동주택 공시가격 추이 | PNU 로 연도별 공시가격·㎡당 가격·증감률을 표로 만들고 추세와 연평균 상승률을 요약합니다. |
-| 64 | [apick-realestate-news-brief](https://github.com/lead788/apick-realestate-news-brief) | Python | 부동산 뉴스 브리핑 저장 | 키워드별 부동산 뉴스를 모아 마크다운 파일로 저장하고 제목·글자 수를 목록으로 만듭니다. |
+| 64 | [apick-realestate-news-brief](https://github.com/lead788/apick-realestate-news-brief) | Python | 부동산 뉴스 브리핑 표 | 키워드별 부동산 뉴스 헤드라인(제목·언론사·발행일·링크)을 표로 모아 아침 브리핑에 씁니다. |
 | 65 | [apick-realty-agency-leads](https://github.com/lead788/apick-realty-agency-leads) | Node.js | 부동산 업종 사업체 리드 | 부동산 중개·관리 관련 사업체를 지역별로 모아 영업 리스트를 만듭니다. |
 | 66 | [apick-regional-lead-finder](https://github.com/lead788/apick-regional-lead-finder) | Node.js | 지역별 사업체 리드 찾기 | 시·도·시군구와 키워드로 사업체를 검색해 영업 후보 목록 CSV 를 만듭니다. |
 | 67 | [apick-restaurant-lead-finder](https://github.com/lead788/apick-restaurant-lead-finder) | Node.js | 외식업 사업체 목록 | 음식점·외식업 사업체를 지역별로 모아 식자재·POS 영업용 리스트를 만듭니다. |
